@@ -1,5 +1,5 @@
-# Use lightweight nginx image
-FROM nginx:alpine
+# Use AWS ECR Public Gallery instead of Docker Hub
+FROM public.ecr.aws/nginx/nginx:alpine
 
 # Remove default nginx website
 RUN rm -rf /usr/share/nginx/html/*
